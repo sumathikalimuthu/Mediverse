@@ -1,0 +1,35 @@
+# Virtual environments
+myenv/
+mediverse-main2/myenv/
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Uploads / generated data
+uploads/
+mediverse-main2/uploads/
+audio files/
+mediverse-main2/audio files/
+whisper-models/
+mediverse-main2/whisper-models/
+
+# Databases
+*.db
+
+# Node
+node_modules/
+
+# Build / dist
+.dist/
+dist/
+build/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
